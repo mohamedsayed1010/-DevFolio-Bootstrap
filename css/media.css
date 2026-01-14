@@ -1,0 +1,44 @@
+	@media (max-width: 576px){
+        header .container h1{
+        font-size: 50px;
+        padding: 10px 0px;
+        
+        }
+        header .container h1::after{
+         font-size: 20px;
+   
+}
+
+
+
+    #about .container .group-text h5::after{
+    content: ""; 
+    width: 75px ;
+
+    top: 35px ;
+
+    
+}
+
+
+    }
+	@media (min-width: 576px){
+         header .container h1{
+        font-size: 50px;
+        
+        
+        }
+        header .container h1::after{
+         font-size: 20px;
+   
+        }
+    }
+    @media (min-width: 786px){
+         header .container h1{
+        font-size: 72px;
+        }
+         header .container h1::after{
+         font-size: 40px;
+   
+        }
+    }

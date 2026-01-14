@@ -1,0 +1,566 @@
+:root{
+    --main-padding: 50px 0px;
+    --main-margin: 50px 0px;
+    --main-color: rgb(0, 120, 255);
+}
+
+body{ 
+    scroll-behavior: smooth;
+}
+
+nav .f-size{
+    font-size: 16px;
+    font-weight: 500;
+    color: #fff;
+    line-height: 24px;
+}
+
+
+
+header{
+    min-height: 100vh;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5) ,rgba(0, 0, 0, 0.5) ) , url(../images/hero-bg.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+}
+
+header .container h1{
+    font-size: 72px;
+    position: relative;
+    padding: 30px 0px;
+}
+header .container h1::after{
+    content: "|";
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    transform: translate(-50%);
+    -webkit-transform: translate(-50%);
+    -moz-transform: translate(-50%);
+    -ms-transform: translate(-50%);
+    -o-transform: translate(-50%);
+ 
+    animation-name: movetext ;
+    animation-duration: 10s;
+    animation-delay: 0.5s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+}
+
+@keyframes movetext{
+    0%{
+        content: "|";
+    }
+
+    1.25%{
+        content: "p|";
+    }
+    2.5%{
+        content: "ph|";
+    }
+    3.75%{
+         content: "pho|";
+    }
+    5%{
+         content: "phot|";
+    }
+    6.25%{
+        content: "photo|";
+    }
+    7.5%{
+        content: "photog|";
+    }
+    8.75%{
+        content: "photogr|";
+    }
+    10%{
+        content: "photogra|";
+    }
+    11.25%{
+        content: "photograp|";
+    }
+    12.5%{
+        content: "photograph|";
+    }
+    13.75%{
+        content: "photographe|";
+    }
+     15%{
+        content: "photographer|";
+    }
+    
+     16.25%{
+        content: "photographe|";
+    }
+     17.5%{
+        content: "photograph|";
+    }
+     18.75%{
+        content: "photograp|";
+    }
+     20%{
+        content: "photogra|";
+     }
+      21.25%{
+        content: "photogr|";
+    }    
+     22.5%{
+        content: "photog|";
+    }
+    23.75%{
+        content: "photo|";
+    }
+    25%{
+        content: "phot|";
+    }
+    26.25%{
+        content: "pho|";
+    }
+    27.5%{
+        content: "ph|";
+    }
+    28.75%{
+        content: "p|";
+    }
+    30%{
+        content: "|";
+    }
+    31.25%{
+        content: "D|";
+    }
+    32.5%{
+        content: "De|";
+    }
+    33.75%{
+        content: "Des|";
+    }
+    35%{
+        content: "Desi|";
+    }
+    36.25%{
+        content: "Desig|";
+    }
+    38.75%{
+        content: "Design|";
+    }
+    40%{
+        content: "Designe|";
+    }
+    41.25%{
+        content: "Designer|";
+    }
+   
+    42.5%{
+        content: "Designer|";
+    }
+    43.75%{
+        content: "Designe|";
+    }
+    45%{
+        content: "Design|";
+    }
+    46.25%{
+        content: "Desig|";
+    }
+    47.5%{
+        content: "Desi|";
+    }
+    48.75%{
+        content: "Des|";
+    }
+    50%{
+        content: "De|";
+    }
+    51.25%{
+        content: "D|";
+    }
+    52.5%{
+        content: "|";
+    }
+    53.75%{
+         content: "D|";
+    }
+    55%{
+         content: "De|";
+    }
+    56.25%{
+         content: "Dev|";
+    }
+
+    57.5%{
+         content: "Deve|";
+    }
+    
+    58.75%{
+         content: "Devel|";
+    }
+    60%{
+         content: "Develo|";
+    }
+    61.25%{
+         content: "Develop|";
+    }
+    62.5%{
+         content: "Develope|";
+    }
+    63.75%{
+         content: "Developer|";
+    }
+    65%{
+         content: "Develope|";
+    }
+    66.25%{
+         content: "Develop|";
+    }
+    67.5%{
+         content: "Develo|";
+    }
+    68.75%{
+         content: "Devel|";
+    }
+    70%{
+         content: "Deve|";
+    }
+    71.25%{
+         content: "Dev|";
+    }
+    72.5%{
+         content: "De|";
+    }
+    73.75%{
+         content: "D|";
+    }
+    75%{
+         content: "|";
+    }
+    76.25%{
+         content: "|";
+    }
+    77.5%{
+         content: "f|";
+    }
+    78.75%{
+         content: "fr|";
+    }
+    80%{ content: "fre|";
+
+    }   
+    81.25%{
+         content: "free|";
+    }
+    82.5%{
+         content: "freel|";
+    }
+    83.75%{
+        content: "freela|";
+    }
+    85%{
+        content: "freelan|";
+    }
+    86.75%{
+        content: "freelanc|";
+    }
+    87.5%{
+        content: "freelance|";
+    }
+    88.75%{
+        content: "freelancer|";
+    }
+    90%{
+        content: "freelance|";
+    }
+    91.25%{
+         content: "freelanc|";
+    }
+    92.5%{
+         content: "freelan|";
+    }
+    93.75%{
+         content: "freela|";
+    }
+    95%{
+         content: "freel|";
+    }
+    96.25%{
+         content: "free|";
+    }
+    97.5%{
+         content: "fre|";
+    }
+    98.75%{
+         content: "fr|";
+    }
+    99.3%{
+         content: "f|";
+    }
+    100%{
+         content: "|";
+    }
+    
+}
+
+.group .progress{
+    border-radius: 0px;
+    -webkit-border-radius: 0px;
+    -moz-border-radius: 0px;
+    -ms-border-radius: 0px;
+    -o-border-radius: 0px;
+}
+#about .container{
+    box-shadow: 1px 2px 15px rgb(146, 146, 146);
+}
+
+#about .container .group-text h5{
+    position: relative ;
+   
+}
+
+#about .container .group-text h5::after{
+    content: ""; 
+    width: 100px ;
+    height: 3px ;
+    background-color: var(--main-color) ;
+    position: absolute ;
+    top: 45px ;
+    left: 0px ;
+   
+    
+}
+.content-edit h3{
+    font-size: 48px !important;
+    font-weight: 700;
+}
+
+.content-edit p{
+
+    position: relative;
+}
+.content-edit p::after{
+    content: "";
+    width: 50px;
+    height: 5px;
+    background-color: var(--main-color);
+    position: absolute;
+    top: 140%;
+    left: 50%;
+    transform: translateX(-50%);
+    -webkit-transform: translateX(-50%);
+    -moz-transform: translateX(-50%);
+    -ms-transform: translateX(-50%);
+    -o-transform: translateX(-50%);
+}
+
+.container .item{
+   box-shadow: 1px 1px 5px rgb(146, 146, 146);
+   border-radius: 3px;
+   -webkit-border-radius: 3px;
+   -moz-border-radius: 3px;
+   -ms-border-radius: 3px;
+   -o-border-radius: 3px;
+  
+}
+
+.container .item:hover .icon-item {
+    background-color: var(--main-color);
+    border: 10px solid rgba(167, 183, 201, 0.63);
+}
+
+ .item .icon-item{
+    width: 130px;
+    height: 130px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+    margin-top: 40px;
+    border: 10px solid var(--main-color);
+    border-radius: 50%;
+    -webkit-border-radius: 50%;
+    -moz-border-radius: 50%;
+    -ms-border-radius: 50%;
+    -o-border-radius: 50%;
+    font-size: 40px;
+    transition: all 0.5s;
+    -webkit-transition: all 0.5s;
+    -moz-transition: all 0.5s;
+    -ms-transition: all 0.5s;
+    -o-transition: all 0.5s;
+}
+
+.content{
+    height: 50vh;
+    background-image: linear-gradient(rgba(0, 120 , 255 , 0.5),  rgba(0, 120 ,255, 0.5) ) ,url(../images/counters-bg.jpg) ;
+    background-position: center center;
+    background-size: cover;
+    background-attachment: fixed;
+    color: #CDE1F8;
+
+
+
+}
+
+.content .item-icon{
+     width: 70px;
+    height: 70px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+    border: 10px solid #CDE1F8;
+    border-radius: 50%;
+    -webkit-border-radius: 50%;
+    -moz-border-radius: 50%;
+    -ms-border-radius: 50%;
+    -o-border-radius: 50%;
+    font-size: 20px;
+    transition: all 0.5s;
+    -webkit-transition: all 0.5s;
+    -moz-transition: all 0.5s;
+    -ms-transition: all 0.5s;
+    -o-transition: all 0.5s;
+}
+
+.container .icon-card {
+    width: 40px;
+    height: 40px;
+    border: 3px solid var(--main-color);
+    border-radius: 50%;
+    -webkit-border-radius: 50%;
+    -moz-border-radius: 50%;
+    -ms-border-radius: 50%;
+    -o-border-radius: 50%;
+    font-size: 16px;
+    transition: all 0.5s;
+    -webkit-transition: all 0.5s;
+    -moz-transition: all 0.5s;
+    -ms-transition: all 0.5s;
+    -o-transition: all 0.5s;
+}
+
+.container .item-portfolio .img-card img{
+    transition: all 1s;
+    -webkit-transition: all 1s;
+    -moz-transition: all 1s;
+    -ms-transition: all 1s;
+    -o-transition: all 1s;
+}
+
+.container .item-portfolio:hover img{
+    transform: scale(1.5 ,1.5);
+    -webkit-transform: scale(1.5 ,1.5);
+    -moz-transform: scale(1.5 ,1.5);
+    -ms-transform: scale(1.5 ,1.5);
+    -o-transform: scale(1.5 ,1.5);
+}
+
+#testomnial{
+   background-image: linear-gradient(rgba(31, 113, 219, 0.5),  rgba(31, 113, 219, 0.5) ) , url(../images/overlay-bg.jpg);
+   background-position: center center;
+    background-size: cover;
+    background-attachment: fixed;
+
+
+}
+
+#testomnial .container .carousel-item img {
+    width: 180px;
+}
+
+.carousel-indicators [data-bs-target] {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    -webkit-border-radius: 50%;
+    -moz-border-radius: 50%;
+    -ms-border-radius: 50%;
+    -o-border-radius: 50%;
+}
+
+#blog .container .item-blog .list-group span img{
+    width: 35px;
+}
+
+#blog .container .item-blog .card-body h4{
+    background-color: #0078FF;
+    padding: 7px 12px;
+    font-size: 14px;
+}
+
+#blog .container .item-blog .card-body h5{
+    transition: all 0.5s;
+    -webkit-transition: all 0.5s;
+    -moz-transition: all 0.5s;
+    -ms-transition: all 0.5s;
+    -o-transition: all 0.5s;
+}
+
+#blog .container .item-blog .card-body h5:hover{
+    color: var(--main-color);
+}
+
+ .container .fake {
+    position: relative;
+}
+ .container .fake::after{
+    content: "";
+    width: 100px;
+    height: 3px;
+    background-color: var(--main-color);
+    position: absolute;
+    top: 42px;
+    left: 10px;
+}
+ .control-icon{
+    width: 45px;
+    height: 45px;
+    border: 3px solid var(--main-color);
+    border-radius: 50%;
+    -webkit-border-radius: 50%;
+    -moz-border-radius: 50%;
+    -ms-border-radius: 50%;
+    -o-border-radius: 50%;
+    font-size: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 10px;
+    transition: all 0.5s;
+    -webkit-transition: all 0.5s;
+    -moz-transition: all 0.5s;
+    -ms-transition: all 0.5s;
+    -o-transition: all 0.5s;
+}
+
+.control-icon:hover{
+    background-color: var(--main-color);
+    border: 5px solid rgba(167, 183, 201, 0.63);
+}
+
+#contact .container li span{
+    color: var(--main-color);
+}
+
+.bg-img{
+     background-image: linear-gradient(rgba(0, 120 , 255 , 0.5),  rgba(0, 120 ,255, 0.5) ) ,url(../images/overlay-bg.jpg) ;
+    background-position: center center;
+    background-size: cover;
+    background-attachment: fixed;
+
+}
+footer{
+    background-color: #0062D3;
+    color: #fff;
+}
+
+#blog .item-blog li{
+    transition: all 0.5s;
+    -webkit-transition: all 0.5s;
+    -moz-transition: all 0.5s;
+    -ms-transition: all 0.5s;
+    -o-transition: all 0.5s;
+}
+
+#blog .item-blog li:hover{
+    color: var(--main-color);
+}
